@@ -1,6 +1,6 @@
 # Hi, I’m Silvio 👋
 
-I'm a Computer Science PhD student at the University of Pisa and a member of [TusKANNy](http://tuskanny.com/). Most of my work revolves around Information Retrieval, with a focus on efficient algorithms and data structures for Approximate Nearest Neighbors (ANN) search and retrieval.
+I'm a Computer Science PhD student at the University of Pisa and a member of [tusKANNy](http://tuskanny.com/). Most of my work revolves around Information Retrieval, with a focus on efficient algorithms and data structures for Approximate Nearest Neighbors (ANN) search and retrieval.
 
 <p align="left">
   <a href="https://scholar.google.com/citations?user=RPDQv_gAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar"/></a>

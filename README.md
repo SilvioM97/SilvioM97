@@ -1,24 +1,20 @@
-# Hi, I’m Silvio 👋
+# Silvio Martinico
 
-I'm a Computer Science PhD student at the University of Pisa and a member of [tusKANNy](http://tuskanny.com/). Most of my work revolves around Information Retrieval, with a focus on efficient algorithms and data structures for Approximate Nearest Neighbors (ANN) search and retrieval.
+Final-year Computer Science PhD candidate at **University of Pisa** & **ISTI-CNR**, and a founding member of the [**tusKANNy**](http://tuskanny.com/) research group.
 
-<p align="left">
-  <a href="https://scholar.google.com/citations?user=RPDQv_gAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="http://tuskanny.com/people"><img src="https://img.shields.io/badge/TusKANNy-45a194?style=for-the-badge" alt="TusKANNy Group"/></a>
-  <a href="https://www.linkedin.com/in/silvio-martinico-434285221/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://x.com/SilvioMartinico"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"/></a>
-</p>
+I work on **efficient vector search**: algorithms, data structures and systems for approximate nearest neighbor (ANN) search over dense, sparse and multivector embeddings, with a particular focus on late-interaction retrieval. Most of what I build is in **Rust**, with Python bindings.
 
----
+[![Website](https://img.shields.io/badge/Website-1f2937?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAuOCAwLjggMjIuNCAyMi40IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwIi8%2BPHBhdGggZD0iTTEyIDJhMTUuMyAxNS4zIDAgMCAxIDQgMTAgMTUuMyAxNS4zIDAgMCAxLTQgMTAgMTUuMyAxNS4zIDAgMCAxLTQtMTAgMTUuMyAxNS4zIDAgMCAxIDQtMTB6Ii8%2BPC9zdmc%2B)](https://silviom97.github.io/)
+[![Google Scholar](https://img.shields.io/badge/Scholar-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=RPDQv_gAAAAJ)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/silvio-martinico-434285221/)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/SilvioMartinico)
 
-### 🚀 Open Source Projects
+### What I'm working on
 
-As part of the **tusKANNy** research group, I build and maintain tools to advance vector search and multivector retrieval:
-
-* [![TACHIOM](https://img.shields.io/badge/TACHIOM-555555?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TusKANNy/tachiom) [![Stars](https://img.shields.io/github/stars/TusKANNy/tachiom?style=for-the-badge&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/tachiom) *(Creator & Main Maintainer)* <br> State-of-the-art late-interaction multivector retrieval system. Fully written in Rust and with Python APIs.
-
-* [![kANNolo](https://img.shields.io/badge/kANNolo-555555?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TusKANNy/kannolo) [![Stars](https://img.shields.io/github/stars/TusKANNy/kannolo?style=for-the-badge&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/kannolo) *(Creator & Main Maintainer)* <br> A high-performance library for Approximate Nearest Neighbors (ANN) search over dense and sparse embeddings, with a focus on modularity and extensibility. Fully written in Rust and with Python APIs.
-
-* [![Vectorium](https://img.shields.io/badge/Vectorium-555555?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TusKANNy/vectorium) [![Stars](https://img.shields.io/github/stars/TusKANNy/vectorium?style=for-the-badge&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/vectorium) *(Maintainer)* <br> A high-performance Rust library for storing, accessing, and compressing dense, sparse, and multivector embedding datasets.
-
-* [![Awesome Multivector Retrieval](https://img.shields.io/badge/Awesome%20Multivector%20Retrieval-555555?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TusKANNy/awesome-multivector-retrieval) [![Stars](https://img.shields.io/github/stars/TusKANNy/awesome-multivector-retrieval?style=for-the-badge&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/awesome-multivector-retrieval) *(Creator & Main Maintainer)* <br> A curated, continuously updated collection of papers, software, and resources on late-interaction multivector retrieval.
+| Project | What it is | Role |
+|:--|:--|:--|
+| [**TACHIOM**](https://github.com/TusKANNy/tachiom) &nbsp;&nbsp;[![](https://img.shields.io/github/stars/TusKANNy/tachiom?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/tachiom/stargazers) | State-of-the-art late-interaction multivector retrieval<br>[![SIGIR 2026](https://img.shields.io/badge/SIGIR-2026-4b5563?style=flat)](https://arxiv.org/abs/2604.28142) | Creator & lead |
+| [**kANNolo**](https://github.com/TusKANNy/kannolo) &nbsp;&nbsp;[![](https://img.shields.io/github/stars/TusKANNy/kannolo?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/kannolo/stargazers) | Modular, high-performance ANN library for dense and sparse embeddings<br>[![ECIR 2025](https://img.shields.io/badge/ECIR-2025-4b5563?style=flat)](https://arxiv.org/abs/2501.06121) [![arXiv](https://img.shields.io/badge/arXiv-2611.03927-b31b1b?style=flat&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.03927) | Creator & lead |
+| [**Vectorium**](https://github.com/TusKANNy/vectorium) &nbsp;&nbsp;[![](https://img.shields.io/github/stars/TusKANNy/vectorium?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/vectorium/stargazers) | Storage, access and compression for dense, sparse and multivector datasets<br>[![arXiv](https://img.shields.io/badge/arXiv-2611.03927-b31b1b?style=flat&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.03927) | Maintainer |
+| [**Awesome Multivector Retrieval**](https://github.com/TusKANNy/awesome-multivector-retrieval) &nbsp;&nbsp;[![](https://img.shields.io/github/stars/TusKANNy/awesome-multivector-retrieval?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/awesome-multivector-retrieval/stargazers) | Curated list of papers, software and resources on late-interaction retrieval | Creator & lead |
+| [**tuskanny**](https://github.com/TusKANNy/tuskanny) &nbsp;&nbsp;[![](https://img.shields.io/github/stars/TusKANNy/tuskanny?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/tuskanny/stargazers) | One Python package for tusKANNy's Rust engines (kANNolo, Seismic, TACHIOM): dense, sparse and multivector retrieval behind a shared API, with composable two-stage pipelines | Creator |

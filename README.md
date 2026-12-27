@@ -1,6 +1,6 @@
 # Silvio Martinico
 
-Final-year Computer Science PhD candidate at **University of Pisa** & **ISTI-CNR**, and a founding member of the [**tusKANNy**](http://tuskanny.com/) research group.
+Research Fellow at **ISTI-CNR** and final-year PhD candidate at the **University of Pisa**, and a founding member of the [**tusKANNy**](http://tuskanny.com/) research group.
 
 I work on **efficient vector search**: algorithms, data structures and systems for approximate nearest neighbor (ANN) search over dense, sparse and multivector embeddings, with a particular focus on late-interaction retrieval. Most of what I build is in **Rust**, with Python bindings.
 

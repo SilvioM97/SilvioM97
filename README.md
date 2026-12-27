@@ -9,12 +9,17 @@ I work on **efficient vector search**: algorithms, data structures and systems f
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/silvio-martinico-434285221/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/SilvioMartinico)
 
-### What I'm working on
+### Software
 
-| Project | What it is | Role |
+Rust libraries I develop and actively maintain:
+
+| Library | What it is | Role |
 |:--|:--|:--|
 | [**TACHIOM**](https://github.com/TusKANNy/tachiom) &nbsp;&nbsp;[![](https://img.shields.io/github/stars/TusKANNy/tachiom?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/tachiom/stargazers) | State-of-the-art late-interaction multivector retrieval<br>[![SIGIR 2026](https://img.shields.io/badge/SIGIR-2026-4b5563?style=flat)](https://arxiv.org/abs/2604.28142) | Creator & lead |
 | [**kANNolo**](https://github.com/TusKANNy/kannolo) &nbsp;&nbsp;[![](https://img.shields.io/github/stars/TusKANNy/kannolo?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/kannolo/stargazers) | Modular, high-performance ANN library for dense and sparse embeddings<br>[![ECIR 2025](https://img.shields.io/badge/ECIR-2025-4b5563?style=flat)](https://arxiv.org/abs/2501.06121) [![arXiv](https://img.shields.io/badge/arXiv-2611.03927-b31b1b?style=flat&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.03927) | Creator & lead |
 | [**Vectorium**](https://github.com/TusKANNy/vectorium) &nbsp;&nbsp;[![](https://img.shields.io/github/stars/TusKANNy/vectorium?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/vectorium/stargazers) | Storage, access and compression for dense, sparse and multivector datasets<br>[![arXiv](https://img.shields.io/badge/arXiv-2611.03927-b31b1b?style=flat&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.03927) | Maintainer |
-| [**Awesome Multivector Retrieval**](https://github.com/TusKANNy/awesome-multivector-retrieval) &nbsp;&nbsp;[![](https://img.shields.io/github/stars/TusKANNy/awesome-multivector-retrieval?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/awesome-multivector-retrieval/stargazers) | Curated list of papers, software and resources on late-interaction retrieval | Creator & lead |
-| [**tuskanny**](https://github.com/TusKANNy/tuskanny) &nbsp;&nbsp;[![](https://img.shields.io/github/stars/TusKANNy/tuskanny?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/tuskanny/stargazers) | One Python package for tusKANNy's Rust engines (kANNolo, Seismic, TACHIOM): dense, sparse and multivector retrieval behind a shared API, with composable two-stage pipelines | Creator |
+
+Also:
+
+- [**Awesome Multivector Retrieval**](https://github.com/TusKANNy/awesome-multivector-retrieval) &nbsp;[![](https://img.shields.io/github/stars/TusKANNy/awesome-multivector-retrieval?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/awesome-multivector-retrieval/stargazers)<br>A curated list of papers, software and resources on late-interaction retrieval, which I maintain with community contributions from academia and industry.
+- [**tuskanny**](https://github.com/TusKANNy/tuskanny) &nbsp;[![](https://img.shields.io/github/stars/TusKANNy/tuskanny?style=flat&label=%E2%98%85&color=007ec6)](https://github.com/TusKANNy/tuskanny/stargazers)<br>A single Python package for tusKANNy's Rust engines (kANNolo, Seismic, TACHIOM).
